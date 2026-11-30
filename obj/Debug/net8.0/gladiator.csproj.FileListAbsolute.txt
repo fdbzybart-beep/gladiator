@@ -1,0 +1,14 @@
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\bin\Debug\net8.0\gladiator.exe
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\bin\Debug\net8.0\gladiator.deps.json
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\bin\Debug\net8.0\gladiator.runtimeconfig.json
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\bin\Debug\net8.0\gladiator.dll
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\bin\Debug\net8.0\gladiator.pdb
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.AssemblyInfoInputs.cache
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.AssemblyInfo.cs
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.csproj.CoreCompileInputs.cache
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.dll
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\refint\gladiator.dll
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.pdb
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\gladiator.genruntimeconfig.cache
+C:\Users\daniel.bart\source\repos\gladiator\gladiator\obj\Debug\net8.0\ref\gladiator.dll
