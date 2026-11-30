@@ -17,7 +17,7 @@ internal class Program
         while (körProgram)
         {
             Console.Clear();
-            Console.WriteLine("=== GLADIATORARENAN ===");
+            Console.WriteLine("==== GLADIATORARENAN ====");
             Console.WriteLine("1) Spela");
             Console.WriteLine("2) Prestationer & Statistik");
             Console.WriteLine("3) Avsluta");
